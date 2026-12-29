@@ -1,0 +1,12 @@
+{
+  "name": "n8n-blog-to-instagram",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turns new blog articles into branded Instagram posts and Stories, published only after approval.",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
